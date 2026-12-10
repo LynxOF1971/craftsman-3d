@@ -8,11 +8,11 @@ export const SHOP = {
   city: 'Dhaka, Bangladesh',
   // Orders open in WhatsApp, addressed to this number.
   // Country code + number, digits only. Example: 8801712345678
-  whatsapp: '', // your WhatsApp number, e.g. 8801712345678
+  whatsapp: '8801775767444',
   // Numbers customers send bKash / Nagad payments to.
   bkash: '01XXXXXXXXX',
   nagad: '01XXXXXXXXX',
-  facebook: '', // your Facebook page link (empty = hidden)
+  facebook: 'https://www.facebook.com/Craftsman3D',
   instagram: '', // your Instagram link (empty = hidden)
   // Google Sheet that logs every order. Paste your Apps Script web app link here
   // (it ends in /exec). Leave it empty to turn the sheet off. Steps: see the notes at the top of google-sheet/Code.gs
