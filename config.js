@@ -1,0 +1,110 @@
+// ─────────────────────────────────────────────────────────────
+//  Shop settings. Edit this file to change prices, colours,
+//  delivery fees and where orders are sent.
+// ─────────────────────────────────────────────────────────────
+
+export const SHOP = {
+  name: 'Craftsman 3D',
+  city: 'Dhaka, Bangladesh',
+  // Orders open in WhatsApp, addressed to this number.
+  // Country code + number, digits only. Example: 8801712345678
+  whatsapp: '', // your WhatsApp number, e.g. 8801712345678
+  // Numbers customers send bKash / Nagad payments to.
+  bkash: '01XXXXXXXXX',
+  nagad: '01XXXXXXXXX',
+  facebook: '', // your Facebook page link (empty = hidden)
+  instagram: '', // your Instagram link (empty = hidden)
+  // Google Sheet that logs every order. Paste your Apps Script web app link here
+  // (it ends in /exec). Leave it empty to turn the sheet off. Steps: see the notes at the top of google-sheet/Code.gs
+  orderSheet: '',
+};
+
+// Delivery fees in taka. Delivery is free when the items total
+// (before delivery) reaches the amount for that area. 0 turns it off.
+export const DELIVERY = {
+  dhaka: 60,
+  outside: 110,
+  freeDhakaFrom: 600, // inside Dhaka: free from ৳600
+  freeOutsideFrom: 900, // outside Dhaka: free from ৳900
+};
+
+// Free membership invitation card, added to every order whose items total
+// (before delivery) is this amount or more. 0 turns it off.
+export const MEMBERSHIP = {
+  cardFrom: 600,
+  // Members are found by mobile number in the membership form sheet, through the
+  // same Apps Script link as orderSheet (google-sheet/Code.gs). Leave empty to turn off.
+  check: '',
+  // Members get free delivery (inside and outside Dhaka) from this items total.
+  freeDeliveryFrom: 500,
+  // Member discounts on the items total, biggest first: 5% on any order, 10% from ৳1,200.
+  discounts: [
+    { from: 1200, percent: 10 },
+    { from: 0, percent: 5 },
+  ],
+  maxOff: 150, // the member discount never goes above this many taka. 0 = no limit.
+};
+
+// Prices in taka.
+export const PRICES = {
+  clickerFirstKey: 150, // English letters
+  clickerFirstKeyBn: 200, // Bangla letters
+  clickerExtraKey: 50, // every key after the first, symbols included
+  clickerMaxKeys: 10,
+  bag: 250, // backpack keyring (no longer listed in the shop)
+  portrait: 290, // portrait keychain, one person
+  portraitTwo: 390, // portrait keychain, multiple people
+  custom: 250, // custom design keychain: fixed price, we design it from the customer's idea
+  bookBase: 350, // includes bookBasePages
+  bookBasePages: 4,
+  bookExtraPage: 25,
+  bookMaxPages: 8,
+  bookName: 70,
+  name: 150,
+  nfc: 150, // added to the name keychain; NFC keychain total is ৳300
+  plate: 200,
+  nameSymbol: 50, // each symbol on a name keychain (0 = free)
+  dorieeBase: 150, // cord only
+  dorieeLetter: 30, // each letter bead
+  dorieeCharm: 30, // each selected charm
+  dorieeMaxLetters: 10,
+  backText: 70, // writing on the back of a name keychain, NFC keychain or backpack keyring
+  plateBack: 70, // phone number printed on the back of the number plate
+  roundOff: 10, // an item whose price ends in 00 costs this much less (200 → 190, 300 → 290). 0 turns it off.
+};
+
+// The only filament colours the shop prints with.
+export const COLORS = [
+  { id: 'red', name: 'Red', hex: '#E8202A' },
+  { id: 'orange', name: 'Orange', hex: '#FF7F11' },
+  { id: 'yellow', name: 'Yellow', hex: '#FFE500' },
+  { id: 'babypink', name: 'Baby Pink', hex: '#F7B6D9' },
+  { id: 'lavender', name: 'Lavender', hex: '#B98BEF' },
+  { id: 'hotpink', name: 'Hot Pink', hex: '#FF4FC8' },
+  { id: 'green', name: 'Green', hex: '#12B33A' },
+  { id: 'neon', name: 'Neon Green', hex: '#7DF52A' },
+  { id: 'olive', name: 'Olive', hex: '#6B7A1E' },
+  { id: 'blue', name: 'Blue', hex: '#0A5BE0' },
+  { id: 'sky', name: 'Sky Blue', hex: '#7CCCF7' },
+  { id: 'black', name: 'Black', hex: '#1C1C1C' },
+  { id: 'white', name: 'White', hex: '#FFFFFF' },
+  { id: 'gray', name: 'Gray', hex: '#A3A3A3' },
+  { id: 'navy', name: 'Navy Blue', hex: '#1E2F5C' },
+  { id: 'chocolate', name: 'Chocolate', hex: '#7A4228' },
+  { id: 'bone', name: 'Bone White', hex: '#F4EEDF' },
+  { id: 'oak', name: 'Oak', hex: '#D9A56A' },
+];
+
+// Real photos customers see when they tap "Real photo" on a preview.
+// Put the image files in the photos/ folder and list them here.
+// A product with no photos doesn't show the button.
+export const REAL_PHOTOS = {
+  clicker: ['photos/clicker-2.jpg', 'photos/clicker-1.jpg'],
+  bag: [],
+  portrait: ['photos/portrait-1.jpg'],
+  book: [],
+  nfc: ['photos/nfc-2.jpg', 'photos/nfc-1.jpg'],
+  plate: [],
+  name: [],
+  doriee: ['photos/doriee-1.jpg'],
+};
