@@ -9,16 +9,16 @@
 @font-face { font-family: 'LY Abu Sayed'; src: url('fonts/abu-sayed.ttf') format('truetype'); font-display: swap; }
 
 :root {
-  --ground: #F2F2EF;
-  --stage: #E7E6E0;
-  --stage-dot: #D3D2CB;
+  --ground: #EEF8F6;
+  --stage: #DDF0EB;
+  --stage-dot: #BFE0D8;
   --surface: #FFFFFF;
-  --ink: #121212;
-  --muted: #5E5E5A;
-  --line: #E3E2DC;
-  --line-strong: #CFCEC7;
+  --ink: #2E2A26; /* Craftsman charcoal, from the logo */
+  --muted: #5B6B68;
+  --line: #D3E9E4;
+  --line-strong: #B3D6CE;
   --accent: #FEC401; /* Craftsman yellow, from the logo */
-  --accent-soft: #E0F4F0;
+  --accent-soft: #DDF3EE;
   --accent-text: #0B7A6D;
   --ok: #2BA84A;
   --focus: #2F6FED;
@@ -30,7 +30,7 @@
 html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
-  background: #E9E8E3;
+  background: #CFE8E2;
   color: var(--ink);
   font-family: 'Inter', 'Hind Siliguri', system-ui, -apple-system, sans-serif;
   font-size: 15px;
@@ -63,7 +63,7 @@ main:focus { outline: none; }
   position: sticky; top: 0; z-index: 20;
   display: flex; align-items: center; justify-content: space-between; gap: 12px;
   padding: 10px 16px;
-  background: rgba(242,242,239,.92);
+  background: #0EA691; /* Craftsman teal, from the logo */
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
 }
@@ -387,7 +387,7 @@ footer.site a { color: var(--muted); }
 .more-card .tile { width: 44px; height: 44px; border-radius: 12px; display: flex; align-items: center; justify-content: center; }
 .more-card b { font-size: 14px; line-height: 1.2; }
 .more-card .price { font-size: 12.5px; color: var(--muted); }
-.topbar .brand img { height: 40px; }
+.topbar .brand img { height: 40px; border-radius: 10px; box-shadow: 0 0 0 2px #fff; }
 
 /* The box the customer still needs to fill in */
 input.need { border-color: #C0261D !important; box-shadow: 0 0 0 4px rgba(192, 38, 29, .15) !important; }
